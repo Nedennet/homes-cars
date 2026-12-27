@@ -20,10 +20,10 @@ const mediaLibrary = {
       { type: 'image', src: 'photos/salon.jpeg', alt: 'Vue principale du studio à Bambilor' },
       { type: 'image', src: 'photos/chambreS.jpeg', alt: 'Chambre du studio' },
       { type: 'image', src: 'photos/salonS.jpeg', alt: 'Salon du studio' },
-      { type: 'image', src: 'nouvellesphotos/cuisine_studio.JPG', alt: 'Cuisine du studio' },
-      { type: 'image', src: 'nouvellesphotos/cuisine2_studio.JPG', alt: 'Cuisine du studio' },
-      { type: 'image', src: 'nouvellesphotos/cour_studio.JPG', alt: 'Cour du studio' },
-      { type: 'image', src: 'nouvellesphotos/cour2_studio.JPG', alt: 'Cour du studio' },
+      { type: 'image', src: 'photos/nouvellesphotos/cuisine_studio.JPG', alt: 'Cuisine du studio' },
+      { type: 'image', src: 'photos/nouvellesphotos/cuisine2_studio.jpeg', alt: 'Cuisine du studio' },
+      { type: 'image', src: 'photos/nouvellesphotos/cour_studio.JPG', alt: 'Cour du studio' },
+      { type: 'image', src: 'photos/nouvellesphotos/cour2_studio.JPG', alt: 'Cour du studio' },
 
 
 
@@ -44,19 +44,19 @@ const mediaLibrary = {
     description: 'Photos des espaces de vie et vidéo de visite.',
     items: [
       { type: 'image', src: 'photos/salon2.jpeg', alt: 'Appartement F5 Bambilor' },
-      { type: 'image', src: 'nouvellesphotos/ef_f5.JPG', alt: 'Espace familiale de l’appartement F5' },
-      { type: 'image', src: 'nouvellesphotos/couloir_f5.JPG', alt: 'Espace familiale de l’appartement F5' },
-      { type: 'image', src: 'nouvellesphotos/cuisine_f5.JPG', alt: 'Cuisine de l’appartement F5' },
-      { type: 'image', src: 'nouvellesphotos/cuisine2_f5.JPG', alt: 'Cuisine de l’appartement F5' },
-      { type: 'image', src: 'nouvellesphotos/chambre_f5.JPG', alt: 'Chambre de l’appartement F5' },
-      { type: 'image', src: 'nouvellesphotos/chambre2_f5.JPG', alt: 'Chambre de l’appartement F5' },
-      { type: 'image', src: 'nouvellesphotos/chambre3_f5.JPG', alt: 'Chambre de l’appartement F5' },
-      { type: 'image', src: 'nouvellesphotos/chambre4_f5.JPG', alt: 'Chambre de l’appartement F5' },
-      { type: 'image', src: 'nouvellesphotos/chambre5_f5.JPG', alt: 'Chambre de l’appartement F5' },
-      { type: 'image', src: 'nouvellesphotos/chambre6_f5.JPG', alt: 'Chambre de l’appartement F5' },
-      { type: 'image', src: 'nouvellesphotos/chambre7_f5.JPG', alt: 'Chambre de l’appartement F5' },
-      { type: 'image', src: 'nouvellesphotos/sdb_f5.JPG', alt: 'Salle de bains de l’appartement F5' },
-      { type: 'image', src: 'nouvellesphotos/sdb2_f5.JPG', alt: 'Salle de bains de l’appartement F5' },
+      { type: 'image', src: 'photos/nouvellesphotos/ef_f5.JPG', alt: 'Espace familiale de l’appartement F5' },
+      { type: 'image', src: 'photos/nouvellesphotos/couloir_f5.JPG', alt: 'Espace familiale de l’appartement F5' },
+      { type: 'image', src: 'photos/nouvellesphotos/cuisine_f5.JPG', alt: 'Cuisine de l’appartement F5' },
+      { type: 'image', src: 'photos/nouvellesphotos/cuisine2_f5.JPG', alt: 'Cuisine de l’appartement F5' },
+      { type: 'image', src: 'photos/nouvellesphotos/chambre_f5.JPG', alt: 'Chambre de l’appartement F5' },
+      { type: 'image', src: 'photos/nouvellesphotos/chambre2_f5.JPG', alt: 'Chambre de l’appartement F5' },
+      { type: 'image', src: 'photos/nouvellesphotos/chambre3_f5.JPG', alt: 'Chambre de l’appartement F5' },
+      { type: 'image', src: 'photos/nouvellesphotos/chambre4_f5.JPG', alt: 'Chambre de l’appartement F5' },
+      { type: 'image', src: 'photos/nouvellesphotos/chambre5_f5.JPG', alt: 'Chambre de l’appartement F5' },
+      { type: 'image', src: 'photos/nouvellesphotos/chambre6_f5.JPG', alt: 'Chambre de l’appartement F5' },
+      { type: 'image', src: 'photos/nouvellesphotos/chambre7_f5.JPG', alt: 'Chambre de l’appartement F5' },
+      { type: 'image', src: 'photos/nouvellesphotos/sdb_f5.JPG', alt: 'Salle de bains de l’appartement F5' },
+      { type: 'image', src: 'photos/nouvellesphotos/sdb2_f5.JPG', alt: 'Salle de bains de l’appartement F5' },
 
      
       
