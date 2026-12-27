@@ -24,10 +24,7 @@ const mediaLibrary = {
       { type: 'image', src: 'photos/nouvellesphotos/cuisine2_studio.jpeg', alt: 'Cuisine du studio' },
       { type: 'image', src: 'photos/nouvellesphotos/cour_studio.JPG', alt: 'Cour du studio' },
       { type: 'image', src: 'photos/nouvellesphotos/cour2_studio.JPG', alt: 'Cour du studio' },
-
-
-
-
+      { type: 'video', src: 'photos/nouvellesphotos/videoCour_studio.mov', title: 'Vidéo du studio' },
       { type: 'video', src: 'photos/video1.mp4', title: 'Vidéo du studio' }
     ]
   },
